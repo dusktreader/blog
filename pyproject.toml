@@ -10,19 +10,19 @@ license-files = [
     "LICENSE.md",
     "docs/LICENSE.md",
 ]
-requires-python = "~=3.13"
+requires-python = ">=3.13"
 dependencies = [
     "inflection>=0.5.1",
-    "loguru>=0.7.3",
-    "mkdocs-material>=9.6.9",
-    "mkdocs-rss-plugin>=1.17.1",
-    "mkdocstrings[python]>=0.29.0",
-    "py-buzz>=7.0.0",
-    "pydantic>=2.11.2",
-    "pyyaml>=6.0.2",
-    "snick>=1.4.1",
+    "loguru>=0.8.0",
+    "mkdocs-material>=9.8.2",
+    "mkdocs-rss-plugin>=1.20.0",
+    "mkdocstrings[python]>=1.0.8",
+    "py-buzz>=9.0.1",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "snick>=3.2.0",
     "superfences-ps1>=0.1.0",
-    "typer>=0.15.2",
+    "typer>=0.29.3",
 ]
 
 [project.urls]
@@ -32,8 +32,8 @@ changelog = "https://github.com/dusktreader/blog/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = [
-    "ipython>=9.0.2",
-    "pyclean>=3.1.0",
+    "ipython>=9.19.1",
+    "pyclean>=3.7.0",
 ]
 
 [project.scripts]
